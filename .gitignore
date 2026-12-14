@@ -1,0 +1,7 @@
+Dataset_YOLO/
+runs/detect/predict*/
+runs/detect/val*/
+runs/detect/train/weights/last.pt
+__pycache__/
+*.pyc
+.venv/
