@@ -12,8 +12,8 @@ Bacterial_Leaf_Blight, Brown_Spot, dan Leaf_Blast. Model diimplementasikan pada 
 
 ## Dataset
 - Sumber foto: https://www.kaggle.com/datasets/anshulm257/rice-disease-dataset
-- Anotasi dan pembagian data train/valid/test (Roboflow): https://universe.roboflow.com/ai-workspace-otags/padi-yolo-05yqm
-- Dataset tidak diunggah ke repository ini karena ukurannya besar.
+- Anotasi dan pembagian train/valid/test (Roboflow): https://universe.roboflow.com/ai-workspace-otags/padi-yolo-05yqm
+- Dataset tidak diunggah ke repository karena ukurannya besar.
 
 ## Hasil Evaluasi
 | Model | Data | Precision | Recall | mAP50 | mAP50-95 |
@@ -23,7 +23,7 @@ Bacterial_Leaf_Blight, Brown_Spot, dan Leaf_Blast. Model diimplementasikan pada 
 | Training 2 (YOLO11s, 960) | Validation | 0.320 | 0.249 | 0.216 | 0.063 |
 | Training 2 (YOLO11s, 960) | Testing | 0.430 | 0.074 | 0.077 | 0.029 |
 
-Model yang dipakai di aplikasi: Training 2 (YOLO11s), diekspor ke `models/model.tflite`.
+Model aplikasi: Training 2 (YOLO11s), diekspor ke `models/model.tflite`.
 
 Catatan: Brown_Spot paling baik dikenali. Bacterial_Leaf_Blight dan Leaf_Blast masih lemah karena data berlabel sedikit dan anotasi Blight tidak konsisten.
 
