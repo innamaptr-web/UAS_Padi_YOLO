@@ -5,3 +5,5 @@ runs/detect/train/weights/last.pt
 __pycache__/
 *.pyc
 .venv/
+android/local.properties
+*.iml

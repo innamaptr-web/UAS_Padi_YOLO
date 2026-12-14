@@ -1,0 +1,3 @@
+Bacterial_Leaf_Blight
+Brown_Spot
+Leaf_Blast
